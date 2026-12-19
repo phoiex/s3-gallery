@@ -1,6 +1,6 @@
 {
   "collection": "S3",
-  "updated": "2026-10-29",
+  "updated": "2026-12-19",
   "sites": [
     {
       "id": "L005",
@@ -11,7 +11,11 @@
       "category": "play",
       "label": "角色与趣味",
       "description": "沿着小径走进角色的世界，让品牌变成一座可以探索的小镇。",
-      "tags": ["角色 IP", "品牌世界观", "插画"],
+      "tags": [
+        "角色 IP",
+        "品牌世界观",
+        "插画"
+      ],
       "poster": "assets/posters/L005-dinotaeng.webp",
       "posterAlt": "以 DINOTAENG 为主标题，青绿森林、蓝色溪流、小屋与圆润角色组成的品牌海报",
       "color": "#7b9b52"
@@ -26,7 +30,11 @@
       "category": "play",
       "label": "角色与趣味",
       "description": "像认识游戏里的伙伴一样认识团队，把数字艺术做成一次轻松的游玩。",
-      "tags": ["像素角色", "游戏卡牌", "团队介绍"],
+      "tags": [
+        "像素角色",
+        "游戏卡牌",
+        "团队介绍"
+      ],
       "poster": "assets/posters/L006-raspberry.webp",
       "posterAlt": "奶油纸面上洋红色卡牌与像素水果英雄的树莓工作室海报",
       "color": "#ce326a"
@@ -40,7 +48,11 @@
       "category": "interact",
       "label": "交互与实验",
       "description": "敲下一条命令，打开另一条路。把浏览网站变成有惊喜的探索。",
-      "tags": ["命令终端", "探索导航", "创意工作室"],
+      "tags": [
+        "命令终端",
+        "探索导航",
+        "创意工作室"
+      ],
       "poster": "assets/posters/L012-toyfight.webp",
       "posterAlt": "奶油底色、粉紫色块、像素字体与立体命令终端组成的 ToyFight 海报",
       "color": "#e7afe1"
@@ -54,7 +66,11 @@
       "category": "interact",
       "label": "交互与实验",
       "description": "打开一台永远停在夏天的电脑，在复古窗口里给生活换一首配乐。",
-      "tags": ["复古桌面", "音乐播放器", "窗口交互"],
+      "tags": [
+        "复古桌面",
+        "音乐播放器",
+        "窗口交互"
+      ],
       "poster": "assets/posters/L013-poolsuite.webp",
       "posterAlt": "粉色桌面上叠放的复古音乐窗口与蓝色泳池夏日海报",
       "color": "#e7b9b9"
@@ -68,7 +84,11 @@
       "category": "visual",
       "label": "排版与视觉",
       "description": "在颗粒渐变间移动镜片，看语言与色彩在同一个画面里相遇。",
-      "tags": ["颗粒渐变", "双语镜片", "感官设计"],
+      "tags": [
+        "颗粒渐变",
+        "双语镜片",
+        "感官设计"
+      ],
       "poster": "assets/posters/L014-monopo.webp",
       "posterAlt": "黑底上橙蓝颗粒光带与玻璃透镜构成的 monopo london 抽象海报",
       "color": "#fa8c4b"
@@ -82,7 +102,11 @@
       "category": "interact",
       "label": "交互与实验",
       "description": "一枚黑色晶体，一次长按。进入不可预测的数字感官实验。",
-      "tags": ["黑色晶体", "长按交互", "视觉实验"],
+      "tags": [
+        "黑色晶体",
+        "长按交互",
+        "视觉实验"
+      ],
       "poster": "assets/posters/L015-resn.webp",
       "posterAlt": "暗色空间里悬浮的黑曜石晶体与虹彩反射实验海报",
       "color": "#7975a7"
@@ -96,10 +120,677 @@
       "category": "visual",
       "label": "排版与视觉",
       "description": "让字体占据舞台，让图像打破秩序。滚动本身也是一场编排。",
-      "tags": ["超大字体", "错位图像", "滚动编排"],
+      "tags": [
+        "超大字体",
+        "错位图像",
+        "滚动编排"
+      ],
       "poster": "assets/posters/L016-jomor.webp",
       "posterAlt": "巨幅实验字体与错位摄影拼贴的 Jomor Design 编辑设计海报",
       "color": "#a7b4a1"
+    },
+    {
+      "id": "L017",
+      "name": "Animals in Crisis",
+      "url": "https://animalsincrisis.art/",
+      "domain": "animalsincrisis.art",
+      "style": "角色与绘本",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "粉色天空下，动物和小红车一起穿过雪原。",
+      "tags": [
+        "野生动物",
+        "纸艺插画",
+        "环保叙事"
+      ],
+      "poster": "assets/posters/L017-animals-in-crisis.webp",
+      "posterAlt": "粉色天空下，麝牛俯身看着驶过雪地的红色小车",
+      "color": "#bd656e"
+    },
+    {
+      "id": "L018",
+      "name": "Brosmind",
+      "url": "https://www.brosmind.com/",
+      "domain": "brosmind.com",
+      "style": "角色与绘本",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "粗黑线、荧光色，机器也长着一张脸。",
+      "tags": [
+        "卡通机械",
+        "粗线条",
+        "荧光色"
+      ],
+      "poster": "assets/posters/L018-brosmind.webp",
+      "posterAlt": "橙色背景上，戴王冠的荧光绿贩卖机伸出弹簧手臂",
+      "color": "#f37c1f"
+    },
+    {
+      "id": "L019",
+      "name": "Nicky Case",
+      "url": "https://ncase.me/",
+      "domain": "ncase.me",
+      "style": "角色与绘本",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "小人趴在边框上，像一本手绘笔记。",
+      "tags": [
+        "手绘涂鸦",
+        "互动科普",
+        "笔记"
+      ],
+      "poster": "assets/posters/L019-nicky-case.webp",
+      "posterAlt": "红框眼镜小人与铅笔涂画的拼图块和灯泡",
+      "color": "#eb4926"
+    },
+    {
+      "id": "L020",
+      "name": "Studio Ghibli",
+      "url": "https://www.ghibli.jp/",
+      "domain": "ghibli.jp",
+      "style": "角色与绘本",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "铺满一屏的蓝，几笔勾出龙猫。",
+      "tags": [
+        "动画工作室",
+        "日系插画",
+        "留白"
+      ],
+      "poster": "assets/posters/L020-studio-ghibli.webp",
+      "posterAlt": "蓝天中，红色小飞机绕过积云，草叶从画面下方伸入",
+      "color": "#028ed6"
+    },
+    {
+      "id": "L021",
+      "name": "Tadeas Jalovec",
+      "url": "https://jalovectadeas.cz/",
+      "domain": "jalovectadeas.cz",
+      "style": "像素与复古",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "像素山谷里，个人介绍像游戏开场。",
+      "tags": [
+        "像素风",
+        "山谷",
+        "作品集"
+      ],
+      "poster": "assets/posters/L021-tadeas-jalovec.webp",
+      "posterAlt": "像素山谷、蜿蜒小路与草地上的旅行者",
+      "color": "#79b7ed"
+    },
+    {
+      "id": "L022",
+      "name": "Cameron’s World",
+      "url": "https://www.cameronsworld.net/",
+      "domain": "cameronsworld.net",
+      "style": "像素与复古",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "老网页素材拼出一片闪亮的星空。",
+      "tags": [
+        "早期互联网",
+        "星空",
+        "拼贴"
+      ],
+      "poster": "assets/posters/L022-camerons-world.webp",
+      "posterAlt": "星空里悬浮着带城堡的彩色行星与像素箭头",
+      "color": "#513475"
+    },
+    {
+      "id": "L023",
+      "name": "Simone’s Computer",
+      "url": "https://simone.computer/#/",
+      "domain": "simone.computer",
+      "style": "像素与复古",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "打开文件夹，里面是个人网站的栏目。",
+      "tags": [
+        "电脑桌面",
+        "窗口导航",
+        "作品集"
+      ],
+      "poster": "assets/posters/L023-simones-computer.webp",
+      "posterAlt": "复古电脑、像素台阶与通向星空的屏幕",
+      "color": "#837bd2"
+    },
+    {
+      "id": "L024",
+      "name": "MyRetroTVs",
+      "url": "https://www.myretrotvs.com/",
+      "domain": "myretrotvs.com",
+      "style": "像素与复古",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "选一台老电视，就选了一个年代。",
+      "tags": [
+        "老电视",
+        "拟物交互",
+        "年代导航"
+      ],
+      "poster": "assets/posters/L024-myretrotvs.webp",
+      "posterAlt": "叠在一起的老式显像管电视放出彩条与蓝光",
+      "color": "#da713c"
+    },
+    {
+      "id": "L025",
+      "name": "WebGL Fluid Simulation",
+      "url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "domain": "paveldogreat.github.io",
+      "style": "抽象与生成",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "黑色画布上，彩色流体像墨汁一样散开。",
+      "tags": [
+        "流体模拟",
+        "WebGL",
+        "粒子"
+      ],
+      "poster": "assets/posters/L025-webgl-fluid-simulation.webp",
+      "posterAlt": "黑色背景上，祖母绿和洋红色流体相遇",
+      "color": "#188873"
+    },
+    {
+      "id": "L026",
+      "name": "Silk",
+      "url": "https://weavesilk.com/",
+      "domain": "weavesilk.com",
+      "style": "抽象与生成",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "拖一笔，另一侧也织出对称的光丝。",
+      "tags": [
+        "对称绘画",
+        "光丝",
+        "生成艺术"
+      ],
+      "poster": "assets/posters/L026-silk.webp",
+      "posterAlt": "蓝紫色光丝在黑色背景上织成一对翅膀",
+      "color": "#42b9c0"
+    },
+    {
+      "id": "L027",
+      "name": "Koalas to the Max",
+      "url": "https://www.koalastothemax.com/",
+      "domain": "koalastothemax.com",
+      "style": "抽象与生成",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "扫过圆点，一分为四，渐渐拼出图像。",
+      "tags": [
+        "圆点",
+        "分形",
+        "鼠标交互"
+      ],
+      "poster": "assets/posters/L027-koalas-to-the-max.webp",
+      "posterAlt": "深浅不同的圆点拼成一只考拉的脸",
+      "color": "#889077"
+    },
+    {
+      "id": "L028",
+      "name": "Falling Falling",
+      "url": "https://www.fallingfalling.com/",
+      "domain": "fallingfalling.com",
+      "style": "抽象与生成",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "整屏只留一层层下坠的彩色色块。",
+      "tags": [
+        "色块",
+        "循环动画",
+        "几何"
+      ],
+      "poster": "assets/posters/L028-falling-falling.webp",
+      "posterAlt": "层层错落的鲜艳多边形围成向下的深渊",
+      "color": "#bb2256"
+    },
+    {
+      "id": "L029",
+      "name": "Studio Mut",
+      "url": "https://www.studiomut.com/",
+      "domain": "studiomut.com",
+      "style": "字体与版式",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "三个字母撑满整行，作品缩成一条胶片。",
+      "tags": [
+        "极简设计",
+        "作品集",
+        "超大字"
+      ],
+      "poster": "assets/posters/L029-studio-mut.webp",
+      "posterAlt": "黑色大字与彩色雕塑组成的水平图带",
+      "color": "#2c3979"
+    },
+    {
+      "id": "L030",
+      "name": "Collletttivo",
+      "url": "https://www.collletttivo.it/",
+      "domain": "collletttivo.it",
+      "style": "字体与版式",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "左边的字大到出框，右边只留细小索引。",
+      "tags": [
+        "字体设计",
+        "开源字体",
+        "字形特写"
+      ],
+      "poster": "assets/posters/L030-collletttivo.webp",
+      "posterAlt": "橘红纸面上的巨大黑色字形和浅色标题条",
+      "color": "#d35722"
+    },
+    {
+      "id": "L031",
+      "name": "KIKK",
+      "url": "https://kikk.be/",
+      "domain": "kikk.be",
+      "style": "字体与版式",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "粗黑标题压住细网格，像一张展览海报。",
+      "tags": [
+        "设计节",
+        "网格",
+        "黑白"
+      ],
+      "poster": "assets/posters/L031-kikk.webp",
+      "posterAlt": "细密网格上的黑色粗体与粉红色玻璃球",
+      "color": "#da4e94"
+    },
+    {
+      "id": "L032",
+      "name": "makemepulse",
+      "url": "https://www.makemepulse.com/",
+      "domain": "makemepulse.com",
+      "style": "字体与版式",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "三行细白字，沿着对角线一路读下去。",
+      "tags": [
+        "极简设计",
+        "错位排版",
+        "创意工作室"
+      ],
+      "poster": "assets/posters/L032-makemepulse.webp",
+      "posterAlt": "黑底白字之间穿过一根发光的波形线",
+      "color": "#505364"
+    },
+    {
+      "id": "L033",
+      "name": "Firewatch",
+      "url": "https://www.firewatchgame.com/",
+      "domain": "firewatchgame.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "从山崖到瞭望塔，用几层橙色拉开距离。",
+      "tags": [
+        "森林",
+        "远近层次",
+        "游戏官网"
+      ],
+      "poster": "assets/posters/L033-firewatch.webp",
+      "posterAlt": "松林、湖面和瞭望塔在金橙色山峦间层层展开",
+      "color": "#c6612c",
+      "substyle": "山野与自然"
+    },
+    {
+      "id": "L034",
+      "name": "Fabulab Story",
+      "url": "https://story.fabulab.com/en/",
+      "domain": "story.fabulab.com",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "玻璃罩里装着一座粉色浮岛。",
+      "tags": [
+        "微缩景观",
+        "浮岛",
+        "童话"
+      ],
+      "poster": "assets/posters/L034-fabulab-story.webp",
+      "posterAlt": "玻璃罩内，粉色小岛旁垂下瀑布",
+      "color": "#cb849d",
+      "substyle": "幻想与秘境"
+    },
+    {
+      "id": "L035",
+      "name": "Zoomquilt",
+      "url": "https://zoomquilt.org/",
+      "domain": "zoomquilt.org",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "沿着红色小路，看画中世界不断放大。",
+      "tags": [
+        "无限缩放",
+        "超现实",
+        "协作绘画"
+      ],
+      "poster": "assets/posters/L035-zoomquilt.webp",
+      "posterAlt": "朱红色道路绕过层层延伸的石拱门",
+      "color": "#8d6355",
+      "substyle": "幻想与秘境"
+    },
+    {
+      "id": "L036",
+      "name": "Snow Fall",
+      "url": "https://www.nytimes.com/projects/2012/snow-fall/index.html#/?part=tunnel-creek",
+      "domain": "nytimes.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "雪坡自带留白，标题就落在雾里。",
+      "tags": [
+        "沉浸报道",
+        "雪山",
+        "留白"
+      ],
+      "poster": "assets/posters/L036-snow-fall.webp",
+      "posterAlt": "薄雾中斜斜掠过的雪岭与树林",
+      "color": "#8295a6",
+      "substyle": "山野与自然"
+    },
+    {
+      "id": "L037",
+      "name": "Patatap",
+      "url": "https://www.patatap.com/",
+      "domain": "patatap.com",
+      "style": "声音与节奏",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "敲几个键，色块和线条就组成一段节奏。",
+      "tags": [
+        "键盘演奏",
+        "几何",
+        "声画联动"
+      ],
+      "poster": "assets/posters/L037-patatap.webp",
+      "posterAlt": "蓝灰色纸面上，橙色圆形与黑色点阵交错",
+      "color": "#cb5416"
+    },
+    {
+      "id": "L038",
+      "name": "Radio Garden",
+      "url": "https://radio.garden/",
+      "domain": "radio.garden",
+      "style": "声音与节奏",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "把调频旋钮换成地球，按城市找电台。",
+      "tags": [
+        "地球",
+        "地图",
+        "电台"
+      ],
+      "poster": "assets/posters/L038-radio-garden.webp",
+      "posterAlt": "地球上的绿色电台光点与调频刻度",
+      "color": "#267d51"
+    },
+    {
+      "id": "L039",
+      "name": "Incredibox",
+      "url": "https://www.incredibox.com/",
+      "domain": "incredibox.com",
+      "style": "声音与节奏",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "用一排造型迥异的角色组成乐队。",
+      "tags": [
+        "节拍",
+        "角色设计",
+        "音乐混搭"
+      ],
+      "poster": "assets/posters/L039-incredibox.webp",
+      "posterAlt": "三个穿彩色街头服装的节奏歌手",
+      "color": "#574590"
+    },
+    {
+      "id": "L040",
+      "name": "Webamp",
+      "url": "https://webamp.org/",
+      "domain": "webamp.org",
+      "style": "声音与节奏",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "用像素按钮和均衡器还原桌面播放器。",
+      "tags": [
+        "复古播放器",
+        "像素界面",
+        "均衡器"
+      ],
+      "poster": "assets/posters/L040-webamp.webp",
+      "posterAlt": "银灰色复古播放器与跳动的绿色频谱",
+      "color": "#44579f"
+    },
+    {
+      "id": "L041",
+      "name": "David Milan",
+      "url": "https://www.davidmilan.com/",
+      "domain": "davidmilan.com",
+      "style": "拼贴与混搭",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "把作品裁成字母，标题就是作品集。",
+      "tags": [
+        "手写字",
+        "混合媒介",
+        "字体拼贴"
+      ],
+      "poster": "assets/posters/L041-david-milan.webp",
+      "posterAlt": "条纹、金属与花朵纹理拼成粗体标题",
+      "color": "#d36472"
+    },
+    {
+      "id": "L042",
+      "name": "BeBoldr Studios",
+      "url": "https://www.beboldr-studios.com/",
+      "domain": "beboldr-studios.com",
+      "style": "拼贴与混搭",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "像撕开一页旧报纸，背后露出彩色街景。",
+      "tags": [
+        "撕纸",
+        "街景",
+        "创意工作室"
+      ],
+      "poster": "assets/posters/L042-beboldr-studios.webp",
+      "posterAlt": "撕开的旧纸后露出晴朗街景与红风筝",
+      "color": "#8cbde0"
+    },
+    {
+      "id": "L043",
+      "name": "Where’s Walfredo",
+      "url": "https://whereswalfredo.com/",
+      "domain": "whereswalfredo.com",
+      "style": "拼贴与混搭",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "密密的寻宝画，留一朵白云放标题。",
+      "tags": [
+        "寻宝插画",
+        "商品展示",
+        "手绘地图"
+      ],
+      "poster": "assets/posters/L043-wheres-walfredo.webp",
+      "posterAlt": "细密的彩色节庆插画环绕一朵白云",
+      "color": "#2c9ca8"
+    },
+    {
+      "id": "L044",
+      "name": "OHAKO",
+      "url": "https://ohako.stream/",
+      "domain": "ohako.stream",
+      "style": "拼贴与混搭",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "漫画人物配亮黄标签，像一本音乐杂志。",
+      "tags": [
+        "音乐画像",
+        "漫画",
+        "日式排版"
+      ],
+      "poster": "assets/posters/L044-ohako.webp",
+      "posterAlt": "耳机少女的黑白漫画与亮黄色标题条",
+      "color": "#f6aa16"
+    },
+    {
+      "id": "L045",
+      "name": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en",
+      "domain": "rijksmuseum.nl",
+      "style": "摄影与策展",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "把观众的背影也放进名画的画框。",
+      "tags": [
+        "博物馆",
+        "古典油画",
+        "空间摄影"
+      ],
+      "poster": "assets/posters/L045-rijksmuseum.webp",
+      "posterAlt": "深色墙面上挂着金框帆船油画，观众从前方走过",
+      "color": "#52412d"
+    },
+    {
+      "id": "L046",
+      "name": "Craig Reynolds",
+      "url": "https://www.craig-reynolds.com/",
+      "domain": "craig-reynolds.com",
+      "style": "摄影与策展",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "黑白双联照，从侧脸一下推到特写。",
+      "tags": [
+        "黑白人像",
+        "双联画",
+        "摄影作品集"
+      ],
+      "poster": "assets/posters/L046-craig-reynolds.webp",
+      "posterAlt": "黑白侧脸与眼部特写并置的双联人像",
+      "color": "#797979"
+    },
+    {
+      "id": "L047",
+      "name": "OFFF Barcelona",
+      "url": "https://www.offf.barcelona/",
+      "domain": "offf.barcelona",
+      "style": "摄影与策展",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "用彩色导航条切开整幅建筑照片。",
+      "tags": [
+        "创意节",
+        "建筑摄影",
+        "色条"
+      ],
+      "poster": "assets/posters/L047-offf-barcelona.webp",
+      "posterAlt": "黑白建筑几何体被明亮的彩色条带穿过",
+      "color": "#c76639"
+    },
+    {
+      "id": "L048",
+      "name": "Frank Elstner",
+      "url": "https://www.frankelstner.de/",
+      "domain": "frankelstner.de",
+      "style": "摄影与策展",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "同心圆、放射线和人像，重现老电视片头。",
+      "tags": [
+        "复古电视",
+        "人物传记",
+        "放射构图"
+      ],
+      "poster": "assets/posters/L048-frank-elstner.webp",
+      "posterAlt": "复古摄像机与话筒叠在暖色同心圆前",
+      "color": "#d77c26"
+    },
+    {
+      "id": "L049",
+      "name": "typo/graphic posters",
+      "url": "https://www.typographicposters.com/",
+      "domain": "typographicposters.com",
+      "style": "印刷与档案",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "一张张小海报拼成一面展墙。",
+      "tags": [
+        "海报墙",
+        "平面设计",
+        "设计档案"
+      ],
+      "poster": "assets/posters/L049-typo-graphic-posters.webp",
+      "posterAlt": "几何海报拼成彩色展墙，中间留出白色标题块",
+      "color": "#315ca0"
+    },
+    {
+      "id": "L050",
+      "name": "Annie Atkins",
+      "url": "https://www.annieatkins.com/",
+      "domain": "annieatkins.com",
+      "style": "印刷与档案",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "大块留白中，只摆一叠信件和票据。",
+      "tags": [
+        "电影道具",
+        "信笺",
+        "纸张"
+      ],
+      "poster": "assets/posters/L050-annie-atkins.webp",
+      "posterAlt": "细绳捆起的复古信封、票据与黄铜钥匙",
+      "color": "#b55045"
+    },
+    {
+      "id": "L051",
+      "name": "Lost World’s Fairs",
+      "url": "https://lostworldsfairs.com/",
+      "domain": "lostworldsfairs.com",
+      "style": "印刷与档案",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "用三张复古旅行海报做展馆入口。",
+      "tags": [
+        "旅行海报",
+        "复古印刷",
+        "网络字体"
+      ],
+      "poster": "assets/posters/L051-lost-worlds-fairs.webp",
+      "posterAlt": "复古海底博览会建筑间穿过潜水艇与鳐鱼",
+      "color": "#15787f"
+    },
+    {
+      "id": "L052",
+      "name": "Colossal",
+      "url": "https://www.thisiscolossal.com/",
+      "domain": "thisiscolossal.com",
+      "style": "印刷与档案",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "奶油色纸张配粗字刊头，像翻开艺术报。",
+      "tags": [
+        "艺术杂志",
+        "编辑设计",
+        "当代艺术"
+      ],
+      "poster": "assets/posters/L052-colossal.webp",
+      "posterAlt": "黑色粗字刊头下，粉色纸瓣在展厅里螺旋垂落",
+      "color": "#ba816c"
     }
+  ],
+  "styles": [
+    "角色与绘本",
+    "像素与复古",
+    "抽象与生成",
+    "字体与版式",
+    "场景与叙事",
+    "声音与节奏",
+    "拼贴与混搭",
+    "摄影与策展",
+    "印刷与档案"
   ]
 }

@@ -3,6 +3,8 @@ let sites = [];
 let visibleSites = [];
 let styles = [];
 let activeFilter = 'all';
+let activeSubstyle = 'all';
+const subfilters = $('.subfilters');
 const gallery = $('#gallery');
 const search = $('#search');
 const result = $('#result-note');
@@ -20,42 +22,75 @@ setTheme(storage.get('s3-theme') || (systemDark.matches ? 'dark' : 'light'));
 systemDark.addEventListener('change', (event) => { if (!storage.get('s3-theme')) setTheme(event.matches ? 'dark' : 'light'); });
 $('.theme-toggle').addEventListener('click', () => { const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; storage.set('s3-theme', theme); setTheme(theme); });
 
-function card(site, index) {
+function card(site, index, headingLevel = 4) {
   const e = escapeHTML;
   const item = document.createElement('article');
   item.className = 'site-card';
   item.dataset.id = site.id;
-  item.innerHTML = `<a class="poster-link" href="${e(safeURL(site.url))}" target="_blank" rel="noopener noreferrer" aria-label="${e(site.id)} · ${e(site.name)}，在新标签页打开"><div class="card-meta"><span>${e(site.id)}</span><span>${e(site.label)} / ${String(index + 1).padStart(2, '0')}</span></div><div class="poster"><img src="${e(site.poster)}" alt="${e(site.posterAlt)}" width="1024" height="1536" ${sites.indexOf(site) < 3 ? 'loading="eager"' : 'loading="lazy"'} decoding="async"><span class="visit-badge" aria-hidden="true">↗</span></div><div class="caption"><div class="caption-title"><h4>${e(site.name)}${site.subtitle ? `<span class="subtitle">${e(site.subtitle)}</span>` : ''}</h4><span class="arrow" aria-hidden="true">↗</span></div><p class="description">${e(site.description)}</p><div class="tags">${site.tags.map((tag) => `<span class="tag">${e(tag)}</span>`).join('')}</div><div class="domain">${e(site.domain)}</div></div></a>`;
+  item.innerHTML = `<a class="poster-link" href="${e(safeURL(site.url))}" target="_blank" rel="noopener noreferrer" aria-label="${e(site.id)} · ${e(site.name)}，在新标签页打开"><div class="card-meta"><span>${e(site.id)}</span><span>${e(site.substyle || site.label)} / ${String(index + 1).padStart(2, '0')}</span></div><div class="poster"><img src="${e(site.poster)}" alt="${e(site.posterAlt)}" width="1024" height="1536" ${index < 3 && (activeFilter !== 'all' || site.style === styles[0]) ? 'loading="eager"' : 'loading="lazy"'} decoding="async"><span class="visit-badge" aria-hidden="true">↗</span></div><div class="caption"><div class="caption-title"><h${headingLevel}>${e(site.name)}${site.subtitle ? `<span class="subtitle">${e(site.subtitle)}</span>` : ''}</h${headingLevel}><span class="arrow" aria-hidden="true">↗</span></div><p class="description">${e(site.description)}</p><div class="tags">${site.tags.map((tag) => `<span class="tag">${e(tag)}</span>`).join('')}</div><div class="domain">${e(site.domain)}</div></div></a>`;
   return item;
 }
 
-function buildFilters() {
-  styles = [...new Set(sites.map(site => site.style))];
-  for (const style of styles) {
-    const button = document.createElement('button');
-    button.className = 'filter';
-    button.type = 'button';
-    button.dataset.filter = style;
-    button.setAttribute('aria-pressed', 'false');
-    button.textContent = style;
-    $('.filters').append(button);
+function filterButton(label, value) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'filter';
+  button.dataset.filter = value;
+  button.textContent = label;
+  setPressed(button, value === 'all');
+  return button;
+}
+
+function setPressed(button, active) {
+  button.classList.toggle('is-active', active);
+  button.setAttribute('aria-pressed', String(active));
+}
+
+function buildSubfilters() {
+  activeSubstyle = 'all';
+  const options = [...new Set(sites.filter(site => site.style === activeFilter).map(site => site.substyle).filter(Boolean))];
+  subfilters.replaceChildren();
+  subfilters.hidden = !options.length;
+  if (options.length) {
+    subfilters.append(filterButton('全部细分', 'all'), ...options.map(value => filterButton(value, value)));
   }
+}
+
+function groupHeading(level, label, size) {
+  const heading = document.createElement('h' + level);
+  heading.className = level === 3 ? 'style-heading' : 'substyle-heading';
+  heading.textContent = label;
+  const count = document.createElement('span');
+  count.textContent = String(size).padStart(2, '0');
+  heading.append(count);
+  return heading;
 }
 
 function render() {
   const query = search.value.trim().toLocaleLowerCase();
-  visibleSites = sites.filter((site) => (activeFilter === 'all' || site.style === activeFilter) && [site.id, site.name, site.subtitle || '', site.domain, site.style, site.label, site.description, ...site.tags].join(' ').toLocaleLowerCase().includes(query));
+  visibleSites = sites.filter(site =>
+    (activeFilter === 'all' || site.style === activeFilter) &&
+    (activeSubstyle === 'all' || site.substyle === activeSubstyle) &&
+    [site.id, site.name, site.subtitle, site.domain, site.style, site.substyle, site.label, site.description, ...site.tags]
+      .join(' ').toLocaleLowerCase().includes(query)
+  );
   const content = document.createDocumentFragment();
   for (const style of styles) {
     const group = visibleSites.filter(site => site.style === style);
     if (!group.length) continue;
-    const heading = document.createElement('h3');
-    heading.className = 'style-heading';
-    heading.textContent = style;
-    const count = document.createElement('span');
-    count.textContent = String(group.length).padStart(2, '0');
-    heading.append(count);
-    content.append(heading, ...group.map(card));
+    content.append(groupHeading(3, style, group.length));
+    for (const substyle of new Set(group.map(site => site.substyle))) {
+      const items = group.filter(site => site.substyle === substyle);
+      if (substyle) {
+        const section = document.createElement('section');
+        section.className = 'substyle-group';
+        if (items.length === 2) section.classList.add('is-pair');
+        section.append(groupHeading(4, substyle, items.length), ...items.map((site, i) => card(site, i, 5)));
+        content.append(section);
+      } else {
+        content.append(...items.map((site, i) => card(site, i)));
+      }
+    }
   }
   gallery.replaceChildren(content);
   $('#empty-state').hidden = visibleSites.length !== 0;
@@ -69,13 +104,24 @@ function updateRandomLink() {
 }
 $('.random-link').addEventListener('click', updateRandomLink);
 search.addEventListener('input', render);
-$('.filters').addEventListener('click', (event) => {
-  const button = event.target.closest('.filter');
-  if (!button) return;
-  activeFilter = button.dataset.filter;
-  document.querySelectorAll('.filter').forEach((item) => { const active = item === button; item.classList.toggle('is-active', active); item.setAttribute('aria-pressed', String(active)); });
-  render();
-});
+for (const bar of [$('.filters'), subfilters]) {
+  bar.addEventListener('click', event => {
+    const button = event.target.closest('.filter');
+    if (!button) return;
+    if (bar === subfilters) {
+      activeSubstyle = button.dataset.filter;
+    } else {
+      activeFilter = button.dataset.filter;
+      const url = new URL(location.href);
+      if (activeFilter === 'all') url.searchParams.delete('style');
+      else url.searchParams.set('style', activeFilter);
+      history.replaceState(null, '', url);
+      buildSubfilters();
+    }
+    bar.querySelectorAll('.filter').forEach(item => setPressed(item, item === button));
+    render();
+  });
+}
 $('#reset').addEventListener('click', () => { search.value = ''; document.querySelector('[data-filter="all"]').click(); search.focus(); });
 function setView(view) {
   gallery.classList.toggle('is-list', view === 'list');
@@ -95,7 +141,14 @@ try {
   sites = collection.sites;
   if (!Array.isArray(sites) || !sites.length) throw new Error('Empty collection');
   for (const site of sites) safeURL(site.url);
-  buildFilters();
+  styles = collection.styles || [...new Set(sites.map(site => site.style))];
+  $('.filters').append(...styles.map(style => filterButton(style, style)));
+  const initialStyle = new URLSearchParams(location.search).get('style');
+  if (styles.includes(initialStyle)) {
+    activeFilter = initialStyle;
+    $('.filters').querySelectorAll('.filter').forEach(button => setPressed(button, button.dataset.filter === activeFilter));
+    buildSubfilters();
+  }
   $('#total-count').textContent = String(sites.length).padStart(2, '0');
   document.querySelector('[data-filter="all"] span').textContent = String(sites.length).padStart(2, '0');
   $('#last-updated').dateTime = collection.updated;

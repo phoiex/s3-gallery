@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f1e9">
-  <meta name="description" content="S3 网站收藏画廊。通过原创视觉海报，探索角色世界、交互实验与精彩的网页设计。">
+  <meta name="description" content="S3 网站收藏画廊。按九种风格浏览原创海报，从手绘角色、复古桌面到沉浸场景、摄影与排版。">
   <meta property="og:title" content="S3 Gallery — 值得逛的互联网">
-  <meta property="og:description" content="一张海报，一个入口。持续收藏那些让人眼前一亮的网站。">
+  <meta property="og:description" content="一张海报，一个入口。按九种风格探索 43 个艺术与创意网站。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://phoiex.github.io/s3-gallery/assets/posters/L013-poolsuite.webp">
   <title>S3 Gallery — 值得逛的互联网</title>
@@ -25,7 +25,7 @@
 
     <main>
       <section class="intro" aria-labelledby="main-title">
-        <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> AN ONGOING COLLECTION <span class="edition">VOL. 001 / 2026</span></div>
+        <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> AN ONGOING COLLECTION <span class="edition">VOL. 002 / 2026</span></div>
         <div class="intro-layout">
           <h1 id="main-title">值得逛的<br><span class="title-last">互联网<span class="title-star" aria-hidden="true">✳</span><span class="title-period">。</span></span></h1>
           <div class="intro-aside"><p class="intro-en">Small doors.<br>Wonderful worlds.</p><p class="intro-description">收集那些让人停留的网站。<br>一张海报，一个入口，<br>把好奇心交给下一次点击。</p><a class="random-link" href="https://poolsuite.net/" target="_blank" rel="noopener noreferrer">随便逛一个 <span aria-hidden="true">↗</span></a></div>
@@ -34,18 +34,81 @@
       </section>
 
       <section id="collection" class="collection" aria-labelledby="collection-title">
-        <div class="collection-heading"><h2 id="collection-title">THE COLLECTION <span id="total-count">07</span></h2><div class="view-switch" role="group" aria-label="切换浏览方式"><button type="button" class="view-button is-active" data-view="grid" aria-label="海报视图" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="3" y="3" width="5" height="5"/><rect x="12" y="3" width="5" height="5"/><rect x="3" y="12" width="5" height="5"/><rect x="12" y="12" width="5" height="5"/></svg></button><button type="button" class="view-button" data-view="list" aria-label="清单视图" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 5H17M3 10H17M3 15H17"/></svg></button></div></div>
-        <div class="tools"><div class="filters" role="group" aria-label="按风格筛选"><button class="filter is-active" type="button" data-filter="all" aria-pressed="true">全部 <span>07</span></button></div><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="搜网站 / 风格 / 编号" autocomplete="off" aria-label="搜索网站、风格或 L 编号"><kbd aria-hidden="true">/</kbd></label></div>
+        <div class="collection-heading"><h2 id="collection-title">THE COLLECTION <span id="total-count">43</span></h2><div class="view-switch" role="group" aria-label="切换浏览方式"><button type="button" class="view-button is-active" data-view="grid" aria-label="海报视图" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="3" y="3" width="5" height="5"/><rect x="12" y="3" width="5" height="5"/><rect x="3" y="12" width="5" height="5"/><rect x="12" y="12" width="5" height="5"/></svg></button><button type="button" class="view-button" data-view="list" aria-label="清单视图" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 5H17M3 10H17M3 15H17"/></svg></button></div></div>
+        <div class="tools"><div class="filters" role="group" aria-label="按风格筛选"><button class="filter is-active" type="button" data-filter="all" aria-pressed="true">全部 <span>43</span></button></div><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="搜网站 / 风格 / 编号" autocomplete="off" aria-label="搜索网站、风格或 L 编号"><kbd aria-hidden="true">/</kbd></label></div>
+        <div class="subfilters" role="group" aria-label="按场景细分" hidden></div>
         <p class="result-note" id="result-note" role="status" aria-live="polite">正在打开收藏…</p>
         <div class="gallery" id="gallery"></div>
         <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">✳</span><h3>好像还没收录这个世界。</h3><p>试试网站名、风格，或 L 编号。</p><button id="reset" type="button">查看全部收藏 ↗</button></div>
-        <noscript><p>以下链接可直接访问；启用 JavaScript 可查看完整海报画廊。</p><ul><li><a href="https://en.dinotaeng.com/">L005 · DINOTAENG</a></li><li><a href="https://raspberrytokyo.com/">L006 · Raspberry Studio</a></li><li><a href="https://toyfight.co/">L012 · ToyFight</a></li><li><a href="https://poolsuite.net/">L013 · Poolsuite</a></li><li><a href="https://monopo.london/">L014 · monopo london</a></li><li><a href="https://resn.co.nz/">L015 · Resn</a></li><li><a href="https://www.jomor.design/">L016 · Jomor Design</a></li></ul></noscript>
+        <noscript><p>以下链接可直接访问；启用 JavaScript 可查看完整海报画廊。</p>
+        <h3>角色与绘本</h3><ul>
+          <li><a href="https://en.dinotaeng.com/">L005 · DINOTAENG</a></li>
+          <li><a href="https://animalsincrisis.art/">L017 · Animals in Crisis</a></li>
+          <li><a href="https://www.brosmind.com/">L018 · Brosmind</a></li>
+          <li><a href="https://ncase.me/">L019 · Nicky Case</a></li>
+          <li><a href="https://www.ghibli.jp/">L020 · Studio Ghibli</a></li>
+        </ul>
+        <h3>像素与复古</h3><ul>
+          <li><a href="https://raspberrytokyo.com/">L006 · Raspberry Studio</a></li>
+          <li><a href="https://toyfight.co/">L012 · ToyFight</a></li>
+          <li><a href="https://poolsuite.net/">L013 · Poolsuite</a></li>
+          <li><a href="https://jalovectadeas.cz/">L021 · Tadeas Jalovec</a></li>
+          <li><a href="https://www.cameronsworld.net/">L022 · Cameron’s World</a></li>
+          <li><a href="https://simone.computer/#/">L023 · Simone’s Computer</a></li>
+          <li><a href="https://www.myretrotvs.com/">L024 · MyRetroTVs</a></li>
+        </ul>
+        <h3>抽象与生成</h3><ul>
+          <li><a href="https://monopo.london/">L014 · monopo london</a></li>
+          <li><a href="https://resn.co.nz/">L015 · Resn</a></li>
+          <li><a href="https://paveldogreat.github.io/WebGL-Fluid-Simulation/">L025 · WebGL Fluid Simulation</a></li>
+          <li><a href="https://weavesilk.com/">L026 · Silk</a></li>
+          <li><a href="https://www.koalastothemax.com/">L027 · Koalas to the Max</a></li>
+          <li><a href="https://www.fallingfalling.com/">L028 · Falling Falling</a></li>
+        </ul>
+        <h3>字体与版式</h3><ul>
+          <li><a href="https://www.jomor.design/">L016 · Jomor Design</a></li>
+          <li><a href="https://www.studiomut.com/">L029 · Studio Mut</a></li>
+          <li><a href="https://www.collletttivo.it/">L030 · Collletttivo</a></li>
+          <li><a href="https://kikk.be/">L031 · KIKK</a></li>
+          <li><a href="https://www.makemepulse.com/">L032 · makemepulse</a></li>
+        </ul>
+        <h3>场景与叙事</h3><ul>
+          <li><a href="https://www.firewatchgame.com/">L033 · Firewatch</a></li>
+          <li><a href="https://story.fabulab.com/en/">L034 · Fabulab Story</a></li>
+          <li><a href="https://zoomquilt.org/">L035 · Zoomquilt</a></li>
+          <li><a href="https://www.nytimes.com/projects/2012/snow-fall/index.html#/?part=tunnel-creek">L036 · Snow Fall</a></li>
+        </ul>
+        <h3>声音与节奏</h3><ul>
+          <li><a href="https://www.patatap.com/">L037 · Patatap</a></li>
+          <li><a href="https://radio.garden/">L038 · Radio Garden</a></li>
+          <li><a href="https://www.incredibox.com/">L039 · Incredibox</a></li>
+          <li><a href="https://webamp.org/">L040 · Webamp</a></li>
+        </ul>
+        <h3>拼贴与混搭</h3><ul>
+          <li><a href="https://www.davidmilan.com/">L041 · David Milan</a></li>
+          <li><a href="https://www.beboldr-studios.com/">L042 · BeBoldr Studios</a></li>
+          <li><a href="https://whereswalfredo.com/">L043 · Where’s Walfredo</a></li>
+          <li><a href="https://ohako.stream/">L044 · OHAKO</a></li>
+        </ul>
+        <h3>摄影与策展</h3><ul>
+          <li><a href="https://www.rijksmuseum.nl/en">L045 · Rijksmuseum</a></li>
+          <li><a href="https://www.craig-reynolds.com/">L046 · Craig Reynolds</a></li>
+          <li><a href="https://www.offf.barcelona/">L047 · OFFF Barcelona</a></li>
+          <li><a href="https://www.frankelstner.de/">L048 · Frank Elstner</a></li>
+        </ul>
+        <h3>印刷与档案</h3><ul>
+          <li><a href="https://www.typographicposters.com/">L049 · typo/graphic posters</a></li>
+          <li><a href="https://www.annieatkins.com/">L050 · Annie Atkins</a></li>
+          <li><a href="https://lostworldsfairs.com/">L051 · Lost World’s Fairs</a></li>
+          <li><a href="https://www.thisiscolossal.com/">L052 · Colossal</a></li>
+        </ul>
+        </noscript>
       </section>
 
       <section id="about" class="about" aria-labelledby="about-title"><span class="about-star" aria-hidden="true">✳</span><div><p class="eyebrow">A LIVING GALLERY</p><h2 id="about-title">互联网很大，<br>留一点位置给惊喜。</h2><p>这是 S3 的网站收藏入口。我们用原创海报记录每个网站带来的第一份灵感，也为下一次想起它时，留下一扇容易找到的门。</p><p class="small">海报是对各站风格的 AI 视觉演绎，原站内容归各自作者所有。收藏持续更新。</p></div><a class="source-link" href="https://github.com/phoiex/s3-gallery" target="_blank" rel="noopener noreferrer">收藏档案 & 更新记录 <span aria-hidden="true">↗</span></a></section>
     </main>
 
-    <footer><a class="footer-brand" href="./">S3 GALLERY <span aria-hidden="true">✳</span></a><span>CURATED BY UXIE · MADE BY HECATE</span><span>最近更新 <time id="last-updated" datetime="2026-10-29">2026.10.29</time></span><a href="#" aria-label="回到顶部">BACK TO TOP ↑</a></footer>
+    <footer><a class="footer-brand" href="./">S3 GALLERY <span aria-hidden="true">✳</span></a><span>CURATED BY UXIE · MADE BY HECATE</span><span>最近更新 <time id="last-updated" datetime="2026-12-19">2026.12.19</time></span><a href="#" aria-label="回到顶部">BACK TO TOP ↑</a></footer>
   </div>
 </body>
 </html>

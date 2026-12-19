@@ -5,6 +5,14 @@ const collection = JSON.parse(await readFile(new URL('data/sites.json', root), '
 assert.equal(collection.collection, 'S3');
 assert.match(collection.updated, /^\d{4}-\d{2}-\d{2}$/);
 assert.ok(collection.sites.length > 0);
+assert.deepEqual([...new Set(collection.styles)].sort(), [...new Set(collection.sites.map(site => site.style))].sort());
+assert.equal(collection.styles.length, new Set(collection.styles).size);
+for (const style of collection.styles) {
+  const group = collection.sites.filter(site => site.style === style);
+  if (group.some(site => site.substyle)) {
+    assert.ok(group.every(site => site.substyle?.trim()), 'Incomplete substyles: ' + style);
+  }
+}
 const ids = new Set();
 const urls = new Set();
 const html = await readFile(new URL('index.html', root), 'utf8');
