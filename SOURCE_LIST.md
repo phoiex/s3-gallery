@@ -172,3 +172,34 @@ Uxie 于 2026-10-29 提供，Hecate 按此制作首版。这里保留本次发�
 | L082 | SpaceEngine | https://spaceengine.org/ | 星云、宇宙、行星轮廓 |
 | L083 | Outer Wilds | https://www.mobiusdigitalgames.com/outer-wilds.html | 星际拓荒、篝火、星空 |
 | L084 | Haven | https://www.thegamebakers.com/haven/ | 异星、草坡、巨月 |
+
+## 第四期 · [写实沉浸式场景](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF#collection) · 2026-12-20
+
+本期 12 个作品均经仓库维护者审核通过。L085–L096 按三个二级分类排列，每类 4 个。部分实时场景需要支持 WebGPU 的浏览器。Fiordo Nórdico 与 Ember Fjord 链接到公开作品页，完整演示可能需要登录。
+
+### [山湖与舟影](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF&substyle=%E5%B1%B1%E6%B9%96%E4%B8%8E%E8%88%9F%E5%BD%B1#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L085 | Sierra Water | https://patch.gg/luisgros/sierra-water | 山湖、快艇、浅滩、倒影 |
+| L086 | Sakura Fantasy | https://sakura.billpwchan.art/ | 樱花、木船、晨雾、四季 |
+| L087 | River Morning | https://starknightt.github.io/river-morning/ | 钓鱼、林间溪流、晨光、WebGPU |
+| L088 | VistaWASM | https://0xe25f.github.io/vistawasm/demo/ | 河谷、地形、森林、WebGPU |
+
+### [冰川与峡湾](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF&substyle=%E5%86%B0%E5%B7%9D%E4%B8%8E%E5%B3%A1%E6%B9%BE#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L089 | Fjord Flight | https://starknightt.github.io/fjord-flight/ | 水上飞机、峡湾、瀑布、晨雾 |
+| L090 | Fiordo Nórdico | https://horizonx.so/explore/fiordo-nordico | 冰川、雪山、浮冰、倒影 |
+| L091 | Glacial Valley | https://deedy.github.io/glacial-valley/ | 冰川、湖畔、木桥、雪山 |
+| L092 | Snowflow | https://snowflow-lilac.vercel.app/ | 滑雪、粉雪、雪山、WebGPU |
+
+### [暮光与夜色](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF&substyle=%E6%9A%AE%E5%85%89%E4%B8%8E%E5%A4%9C%E8%89%B2#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L093 | WILLOW | https://uling19.github.io/willow-lake/ | 柳湾秘境、木屋、湖畔、黄昏 |
+| L094 | Ember Fjord | https://horizonx.so/explore/ember-fjord | 夕阳、峡湾、波纹、逆光 |
+| L095 | 雪夜小屋 | https://www.arky.ca/snowhut | 极光、雪松、木屋、雪夜、SnowHut |
+| L096 | Mirror Lake | https://lifegameshots.github.io/mirror-lake/ | 星空、行星、倒影、湖泊 |

@@ -4,7 +4,10 @@
 
 **线上入口：https://phoiex.github.io/s3-gallery/**
 
-当前主表是 [`data/sites.json`](data/sites.json)，沿用 Uxie 的 L 编号。本期共收录 75 个网站、9 种风格。其中[场景与叙事](https://phoiex.github.io/s3-gallery/?style=场景与叙事#collection)有 36 个网站，按 8 个二级分类展示。三期来源及编号见 [SOURCE_LIST.md](SOURCE_LIST.md)。
+当前主表是 [`data/sites.json`](data/sites.json)，沿用 Uxie 的 L 编号。画廊共收录 **87 个网站，分为 10 种风格**。四期来源及编号见 [SOURCE_LIST.md](SOURCE_LIST.md)。
+
+- [写实沉浸式场景](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF#collection) 收录 12 个网站，分为[山湖与舟影](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF&substyle=%E5%B1%B1%E6%B9%96%E4%B8%8E%E8%88%9F%E5%BD%B1#collection)、[冰川与峡湾](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF&substyle=%E5%86%B0%E5%B7%9D%E4%B8%8E%E5%B3%A1%E6%B9%BE#collection)、[暮光与夜色](https://phoiex.github.io/s3-gallery/?style=%E5%86%99%E5%AE%9E%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%9C%BA%E6%99%AF&substyle=%E6%9A%AE%E5%85%89%E4%B8%8E%E5%A4%9C%E8%89%B2#collection)，每类 4 个。
+- [场景与叙事](https://phoiex.github.io/s3-gallery/?style=场景与叙事#collection) 收录 36 个网站，分为 8 个二级分类。
 
 ## 本地打开
 

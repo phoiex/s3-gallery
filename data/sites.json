@@ -1,6 +1,6 @@
 {
   "collection": "S3",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sites": [
     {
       "id": "L005",
@@ -1389,6 +1389,247 @@
       "posterAlt": "一轮巨月升起在紫红色草原和漂浮的岩石上方",
       "color": "#b14572",
       "substyle": "星球与探索"
+    },
+    {
+      "id": "L085",
+      "name": "Sierra Water",
+      "url": "https://patch.gg/luisgros/sierra-water",
+      "domain": "patch.gg",
+      "style": "写实沉浸式场景",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "从松林边的浅滩出发，驾驶快艇，在湖面划出一道白色尾浪。",
+      "tags": [
+        "山湖",
+        "快艇",
+        "浅滩",
+        "倒影"
+      ],
+      "poster": "assets/posters/L085-sierra-water.webp",
+      "posterAlt": "碧绿的湖水中，木质快艇拖出弧形白浪，浅水下的岩石清晰可见",
+      "color": "#236255",
+      "substyle": "山湖与舟影"
+    },
+    {
+      "id": "L086",
+      "name": "Sakura Fantasy",
+      "url": "https://sakura.billpwchan.art/",
+      "domain": "sakura.billpwchan.art",
+      "style": "写实沉浸式场景",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "沿河乘舟穿过四季，晨光把船影和水雾染成淡金色。",
+      "tags": [
+        "樱花",
+        "木船",
+        "晨雾",
+        "四季"
+      ],
+      "poster": "assets/posters/L086-sakura-fantasy.webp",
+      "posterAlt": "樱花枝下，一叶篷舟驶过金色晨雾中的河面",
+      "color": "#c2927b",
+      "substyle": "山湖与舟影"
+    },
+    {
+      "id": "L087",
+      "name": "River Morning",
+      "url": "https://starknightt.github.io/river-morning/",
+      "domain": "starknightt.github.io",
+      "style": "写实沉浸式场景",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "清晨走到碎石滩，沿着树影和水纹寻找下竿的位置。",
+      "tags": [
+        "钓鱼",
+        "林间溪流",
+        "晨光",
+        "WebGPU"
+      ],
+      "poster": "assets/posters/L087-river-morning.webp",
+      "posterAlt": "清晨的松林河谷里，钓鱼人站在碎石滩上挥竿",
+      "color": "#936c42",
+      "substyle": "山湖与舟影"
+    },
+    {
+      "id": "L088",
+      "name": "VistaWASM",
+      "url": "https://0xe25f.github.io/vistawasm/demo/",
+      "domain": "0xe25f.github.io",
+      "style": "写实沉浸式场景",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "贴着水面观察树影，或升到空中看河道如何穿过森林。",
+      "tags": [
+        "河谷",
+        "地形",
+        "森林",
+        "WebGPU"
+      ],
+      "poster": "assets/posters/L088-vistawasm.webp",
+      "posterAlt": "蓝天白云下河水穿过绿林，近岸的卵石映在清澈的水里",
+      "color": "#348480",
+      "substyle": "山湖与舟影"
+    },
+    {
+      "id": "L089",
+      "name": "Fjord Flight",
+      "url": "https://starknightt.github.io/fjord-flight/",
+      "domain": "starknightt.github.io",
+      "style": "写实沉浸式场景",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "驾驶水上飞机掠过峡湾，切换机位，看晨雾从崖壁之间散开。",
+      "tags": [
+        "水上飞机",
+        "峡湾",
+        "瀑布",
+        "晨雾"
+      ],
+      "poster": "assets/posters/L089-fjord-flight.webp",
+      "posterAlt": "红色水上飞机掠过晨光中的峡湾，崖侧挂着一道瀑布",
+      "color": "#c56445",
+      "substyle": "冰川与峡湾"
+    },
+    {
+      "id": "L090",
+      "name": "Fiordo Nórdico",
+      "url": "https://horizonx.so/explore/fiordo-nordico",
+      "domain": "horizonx.so",
+      "style": "写实沉浸式场景",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "雪峰和浮冰在水面上拼成一面蓝镜。作品页可看预览，演示可能需要登录。",
+      "tags": [
+        "冰川",
+        "雪山",
+        "浮冰",
+        "倒影"
+      ],
+      "poster": "assets/posters/L090-fiordo-nordico.webp",
+      "posterAlt": "蓝色浮冰与粉色晨光中的雪峰倒映在平静的峡湾",
+      "color": "#77a5bd",
+      "substyle": "冰川与峡湾"
+    },
+    {
+      "id": "L091",
+      "name": "Glacial Valley",
+      "url": "https://deedy.github.io/glacial-valley/",
+      "domain": "deedy.github.io",
+      "style": "写实沉浸式场景",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "沿碎石湖岸走向木桥，转身就能看见雪坡一直延伸到水边。",
+      "tags": [
+        "冰川",
+        "湖畔",
+        "木桥",
+        "雪山"
+      ],
+      "poster": "assets/posters/L091-glacial-valley.webp",
+      "posterAlt": "一段木栈桥从碎石岸伸进冰川湖，两侧是被晨光照亮的雪山",
+      "color": "#88b5c6",
+      "substyle": "冰川与峡湾"
+    },
+    {
+      "id": "L092",
+      "name": "Snowflow",
+      "url": "https://snowflow-lilac.vercel.app/",
+      "domain": "snowflow-lilac.vercel.app",
+      "style": "写实沉浸式场景",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "滑过起伏的雪脊，侧光把风吹出的细纹和扬起的雪粉照亮。",
+      "tags": [
+        "滑雪",
+        "粉雪",
+        "雪山",
+        "WebGPU"
+      ],
+      "poster": "assets/posters/L092-snowflow.webp",
+      "posterAlt": "穿红色外套的滑雪者在雪坡上划出一条弯曲的雪痕",
+      "color": "#acb3d2",
+      "substyle": "冰川与峡湾"
+    },
+    {
+      "id": "L093",
+      "name": "WILLOW",
+      "url": "https://uling19.github.io/willow-lake/",
+      "domain": "uling19.github.io",
+      "style": "写实沉浸式场景",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "从湖区全景切到林间小屋，换到黄昏，看灯光一点点映进湖里。",
+      "tags": [
+        "柳湾秘境",
+        "木屋",
+        "湖畔",
+        "黄昏"
+      ],
+      "poster": "assets/posters/L093-willow.webp",
+      "posterAlt": "林边木屋亮着暖灯，窗光倒映在暮色中的湖面",
+      "color": "#5b7666",
+      "substyle": "暮光与夜色"
+    },
+    {
+      "id": "L094",
+      "name": "Ember Fjord",
+      "url": "https://horizonx.so/explore/ember-fjord",
+      "domain": "horizonx.so",
+      "style": "写实沉浸式场景",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "夕阳落入两岸之间，在水面留下一道铜光。作品页可看预览，演示可能需要登录。",
+      "tags": [
+        "夕阳",
+        "峡湾",
+        "波纹",
+        "逆光"
+      ],
+      "poster": "assets/posters/L094-ember-fjord.webp",
+      "posterAlt": "落日悬在两壁暗色山崖之间，铜红色的倒影沿水面铺开",
+      "color": "#b65732",
+      "substyle": "暮光与夜色"
+    },
+    {
+      "id": "L095",
+      "name": "雪夜小屋",
+      "url": "https://www.arky.ca/snowhut",
+      "domain": "arky.ca",
+      "style": "写实沉浸式场景",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "从雪原移到溪边，把极光、松林和窗灯编排成一段运镜。",
+      "tags": [
+        "极光",
+        "雪松",
+        "木屋",
+        "雪夜",
+        "SnowHut"
+      ],
+      "poster": "assets/posters/L095-snowhut.webp",
+      "posterAlt": "极光掠过雪松林，积雪中的木屋亮起暖黄色的灯",
+      "color": "#42688a",
+      "substyle": "暮光与夜色"
+    },
+    {
+      "id": "L096",
+      "name": "Mirror Lake",
+      "url": "https://lifegameshots.github.io/mirror-lake/",
+      "domain": "lifegameshots.github.io",
+      "style": "写实沉浸式场景",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "带环行星悬在山脊之间，湖面映出另一片夜空。",
+      "tags": [
+        "星空",
+        "行星",
+        "倒影",
+        "湖泊"
+      ],
+      "poster": "assets/posters/L096-mirror-lake.webp",
+      "posterAlt": "带环行星悬在深蓝色的山谷上方，湖面倒映着星空和群山",
+      "color": "#48588f",
+      "substyle": "暮光与夜色"
     }
   ],
   "styles": [
@@ -1397,6 +1638,7 @@
     "抽象与生成",
     "字体与版式",
     "场景与叙事",
+    "写实沉浸式场景",
     "声音与节奏",
     "拼贴与混搭",
     "摄影与策展",
@@ -1412,6 +1654,11 @@
       "建筑与栖居",
       "夜色与冒险",
       "星球与探索"
+    ],
+    "写实沉浸式场景": [
+      "山湖与舟影",
+      "冰川与峡湾",
+      "暮光与夜色"
     ]
   }
 }
