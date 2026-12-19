@@ -780,6 +780,615 @@
       "poster": "assets/posters/L052-colossal.webp",
       "posterAlt": "黑色粗字刊头下，粉色纸瓣在展厅里螺旋垂落",
       "color": "#ba816c"
+    },
+    {
+      "id": "L053",
+      "name": "The First Tree",
+      "url": "https://www.thefirsttree.com/",
+      "domain": "thefirsttree.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "橙色狐狸站在冷绿山谷的光里。",
+      "tags": [
+        "狐狸",
+        "森林",
+        "冷暖对比"
+      ],
+      "poster": "assets/posters/L053-the-first-tree.webp",
+      "posterAlt": "橙色狐狸站在岩石上，眺望松林间雾气弥漫的碧绿山谷",
+      "color": "#327864",
+      "substyle": "幻想与秘境"
+    },
+    {
+      "id": "L054",
+      "name": "Neva",
+      "url": "https://neva.game/",
+      "domain": "neva.game",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "枝角白狼藏在粉紫色的暮光中。",
+      "tags": [
+        "枝角白狼",
+        "暮光",
+        "剪影"
+      ],
+      "poster": "assets/posters/L054-neva.webp",
+      "posterAlt": "粉色天空下，白狼、雪岭与鹿角般的树枝交织",
+      "color": "#c490ab",
+      "substyle": "幻想与秘境"
+    },
+    {
+      "id": "L055",
+      "name": "Gardens Interactive",
+      "url": "https://www.gardens.dev/",
+      "domain": "gardens.dev",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "森林像舞台幕布，篝火照亮小队。",
+      "tags": [
+        "森林遗迹",
+        "篝火",
+        "舞台构图"
+      ],
+      "poster": "assets/posters/L055-gardens-interactive.webp",
+      "posterAlt": "高大的树干围成拱门，暖色篝火照亮林间营地",
+      "color": "#406546",
+      "substyle": "幻想与秘境"
+    },
+    {
+      "id": "L056",
+      "name": "Arkadia",
+      "url": "https://arkadia.xyz/",
+      "domain": "arkadia.xyz",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "顺着奇异植物走进一幅层层嵌套的画。",
+      "tags": [
+        "无限缩放",
+        "植物",
+        "超现实"
+      ],
+      "poster": "assets/posters/L056-arkadia.webp",
+      "posterAlt": "奇异的花草围着一池倒映秘境的碧水",
+      "color": "#61783b",
+      "substyle": "幻想与秘境"
+    },
+    {
+      "id": "L057",
+      "name": "Bruno Simon",
+      "url": "https://bruno-simon.com/",
+      "domain": "bruno-simon.com",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "夜空里亮起一座有小车的迷你花园。",
+      "tags": [
+        "3D",
+        "漫游",
+        "作品集"
+      ],
+      "poster": "assets/posters/L057-bruno-simon.webp",
+      "posterAlt": "小车绕过迷你浮岛上的弯道与粉色树冠",
+      "color": "#f98355",
+      "substyle": "微缩与漫游"
+    },
+    {
+      "id": "L058",
+      "name": "Jesse’s Ramen",
+      "url": "https://www.jesse-zhou.com/",
+      "domain": "jesse-zhou.com",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "霓虹招牌把一间小面馆变成作品集。",
+      "tags": [
+        "拉面店",
+        "霓虹",
+        "作品集"
+      ],
+      "poster": "assets/posters/L058-jesses-ramen.webp",
+      "posterAlt": "霓虹灯照亮小面馆，柜台上热气升腾",
+      "color": "#b04282",
+      "substyle": "微缩与漫游"
+    },
+    {
+      "id": "L059",
+      "name": "Animal Crossing",
+      "url": "https://animalcrossing.nintendo.com/new-horizons/",
+      "domain": "animalcrossing.nintendo.com",
+      "style": "场景与叙事",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "把露营、海滩和集市装进一座小岛。",
+      "tags": [
+        "岛屿",
+        "露营",
+        "微缩景观"
+      ],
+      "poster": "assets/posters/L059-animal-crossing.webp",
+      "posterAlt": "碧蓝海面上的小岛有帐篷、果树和木码头",
+      "color": "#53b7a9",
+      "substyle": "微缩与漫游"
+    },
+    {
+      "id": "L060",
+      "name": "Loiter Airways",
+      "url": "https://flyloiter.com/",
+      "domain": "flyloiter.com",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "一扇飞机舷窗，正好替代标题中的 O。",
+      "tags": [
+        "舷窗",
+        "旅行",
+        "字形设计"
+      ],
+      "poster": "assets/posters/L060-loiter-airways.webp",
+      "posterAlt": "暖色机舱壁上的椭圆舷窗框住晚霞和机翼",
+      "color": "#d2905f",
+      "substyle": "微缩与漫游"
+    },
+    {
+      "id": "L061",
+      "name": "旷野之息",
+      "url": "https://www.nintendo.com/jp/zelda/botw/index.html",
+      "domain": "nintendo.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "山崖上的剪影，把视线带向远处的城堡。",
+      "tags": [
+        "塞尔达",
+        "旷野",
+        "逆光"
+      ],
+      "poster": "assets/posters/L061-breath-of-the-wild.webp",
+      "posterAlt": "晨光照过长满金色野草的山崖，远处有城堡和瀑布",
+      "color": "#c8a158",
+      "substyle": "天空与远眺",
+      "subtitle": "Breath of the Wild"
+    },
+    {
+      "id": "L062",
+      "name": "Sky 光·遇",
+      "url": "https://www.thatskygame.com/",
+      "domain": "thatskygame.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "云层之间，草坡上的小路通往天际。",
+      "tags": [
+        "光遇",
+        "云海",
+        "草坡"
+      ],
+      "poster": "assets/posters/L062-sky.webp",
+      "posterAlt": "一条小路穿过翠绿草坡，伸向高耸的白云",
+      "color": "#71b8de",
+      "substyle": "天空与远眺"
+    },
+    {
+      "id": "L063",
+      "name": "Alba",
+      "url": "https://www.albawildlife.com/",
+      "domain": "albawildlife.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "从孩子的视角俯瞰亮蓝色的海湾。",
+      "tags": [
+        "海湾",
+        "俯瞰",
+        "野生动物"
+      ],
+      "poster": "assets/posters/L063-alba.webp",
+      "posterAlt": "海鸥掠过松枝下的蓝色海湾与白色小村",
+      "color": "#389aa2",
+      "substyle": "天空与远眺"
+    },
+    {
+      "id": "L064",
+      "name": "Stardew Valley",
+      "url": "https://www.stardewvalley.net/",
+      "domain": "stardewvalley.net",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "一层层像素山脊从星空下冒出来。",
+      "tags": [
+        "星露谷物语",
+        "像素",
+        "农场"
+      ],
+      "poster": "assets/posters/L064-stardew-valley.webp",
+      "posterAlt": "像素农舍亮起灯光，层叠山脊上方划过流星",
+      "color": "#56824f",
+      "substyle": "天空与远眺"
+    },
+    {
+      "id": "L065",
+      "name": "Ghibli Park",
+      "url": "https://ghibli-park.jp/en/",
+      "domain": "ghibli-park.jp",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "顺着彩色台阶走进手绘街区。",
+      "tags": [
+        "吉卜力公园",
+        "手绘街景",
+        "水彩"
+      ],
+      "poster": "assets/posters/L065-ghibli-park.webp",
+      "posterAlt": "台阶穿过彩色房屋和绿植，通向拱门",
+      "color": "#3fa598",
+      "substyle": "城镇与街巷"
+    },
+    {
+      "id": "L066",
+      "name": "Stray",
+      "url": "https://annapurnainteractive.com/games/stray",
+      "domain": "annapurnainteractive.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "巷子里的霓虹为橘猫勾出一圈红光。",
+      "tags": [
+        "霓虹",
+        "猫",
+        "赛博朋克"
+      ],
+      "poster": "assets/posters/L066-stray.webp",
+      "posterAlt": "橘猫走进雨后的窄巷，红蓝灯光倒映在积水里",
+      "color": "#c24141",
+      "substyle": "城镇与街巷"
+    },
+    {
+      "id": "L067",
+      "name": "How to Time Travel",
+      "url": "https://howtotimetravel.rights4time.com/",
+      "domain": "howtotimetravel.rights4time.com",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "长按进入石墙绿窗的院落，循箭头逛展。",
+      "tags": [
+        "虚拟展览",
+        "庭院",
+        "时空"
+      ],
+      "poster": "assets/posters/L067-how-to-time-travel.webp",
+      "posterAlt": "浅色石墙的绿色拱门里又出现一座院落",
+      "color": "#5a9085",
+      "substyle": "城镇与街巷"
+    },
+    {
+      "id": "L068",
+      "name": "Château de Versailles",
+      "url": "https://www.chateauversailles.fr/",
+      "domain": "chateauversailles.fr",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "宫殿和花园的中轴线正对入口。",
+      "tags": [
+        "凡尔赛宫",
+        "法式园林",
+        "中轴线"
+      ],
+      "poster": "assets/posters/L068-chateau-de-versailles.webp",
+      "posterAlt": "对称的树篱与运河通向金色宫殿",
+      "color": "#8f7644",
+      "substyle": "城镇与街巷"
+    },
+    {
+      "id": "L069",
+      "name": "Sumène Artense",
+      "url": "https://tourisme-sumene-artense.com/",
+      "domain": "tourisme-sumene-artense.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "层层圆形取景框，把目光带进河谷。",
+      "tags": [
+        "河谷",
+        "圆形构图",
+        "取景框"
+      ],
+      "poster": "assets/posters/L069-sumene-artense.webp",
+      "posterAlt": "重叠的圆形纸层中，河流在山谷里蜿蜒",
+      "color": "#b88548",
+      "substyle": "山野与自然"
+    },
+    {
+      "id": "L070",
+      "name": "Visit Finland",
+      "url": "https://www.visitfinland.com/en/",
+      "domain": "visitfinland.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "湖天倒影之间，白字像浮在水面上。",
+      "tags": [
+        "芬兰",
+        "湖面",
+        "倒影"
+      ],
+      "poster": "assets/posters/L070-visit-finland.webp",
+      "posterAlt": "暮色下，红色木屋和针叶林倒映在平静的湖面",
+      "color": "#9797ab",
+      "substyle": "山野与自然"
+    },
+    {
+      "id": "L071",
+      "name": "Juvet",
+      "url": "https://juvet.com/",
+      "domain": "juvet.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "峡湾藏在云层里，山峰只露出一角。",
+      "tags": [
+        "峡湾",
+        "云雾",
+        "山居"
+      ],
+      "poster": "assets/posters/L071-juvet.webp",
+      "posterAlt": "薄雾缠绕陡峭的峡湾，林间露出小屋",
+      "color": "#415955",
+      "substyle": "山野与自然"
+    },
+    {
+      "id": "L072",
+      "name": "Switzerland",
+      "url": "https://www.myswitzerland.com/en/",
+      "domain": "myswitzerland.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "雪峰上的小建筑，衬出云海的辽阔。",
+      "tags": [
+        "瑞士",
+        "雪山",
+        "云海"
+      ],
+      "poster": "assets/posters/L072-switzerland.webp",
+      "posterAlt": "红色列车沿着云海上的雪山驶向小站",
+      "color": "#496999",
+      "substyle": "山野与自然"
+    },
+    {
+      "id": "L073",
+      "name": "Treehotel",
+      "url": "https://treehotel.se/",
+      "domain": "treehotel.se",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "树林里的镜面小屋几乎隐去轮廓。",
+      "tags": [
+        "镜面树屋",
+        "森林",
+        "建筑摄影"
+      ],
+      "poster": "assets/posters/L073-treehotel.webp",
+      "posterAlt": "镜面立方体树屋映出雪中松林，透出暖光",
+      "color": "#727578",
+      "substyle": "建筑与栖居"
+    },
+    {
+      "id": "L074",
+      "name": "Under",
+      "url": "https://under.no/",
+      "domain": "under.no",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "水面切开建筑，三角形屋顶探出海面。",
+      "tags": [
+        "水下餐厅",
+        "海岸",
+        "剖面"
+      ],
+      "poster": "assets/posters/L074-under.webp",
+      "posterAlt": "海面上下的斜置混凝土建筑，水下窗户亮着灯",
+      "color": "#337283",
+      "substyle": "建筑与栖居"
+    },
+    {
+      "id": "L075",
+      "name": "Fogo Island Inn",
+      "url": "https://fogoislandinn.ca/",
+      "domain": "fogoislandinn.ca",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "海浪和黑色岩岸托起一栋白房子。",
+      "tags": [
+        "海岛",
+        "建筑摄影",
+        "海浪"
+      ],
+      "poster": "assets/posters/L075-fogo-island-inn.webp",
+      "posterAlt": "架空的白色旅店立在黑色礁石与海浪之上",
+      "color": "#536775",
+      "substyle": "建筑与栖居"
+    },
+    {
+      "id": "L076",
+      "name": "Dwell",
+      "url": "https://dwell.au/",
+      "domain": "dwell.au",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "山坡上嵌入室内画面，像开了一扇窗。",
+      "tags": [
+        "室内设计",
+        "景观",
+        "拼贴"
+      ],
+      "poster": "assets/posters/L076-dwell.webp",
+      "posterAlt": "金色山坡中嵌着一处带座椅和书架的室内空间",
+      "color": "#9f7549",
+      "substyle": "建筑与栖居"
+    },
+    {
+      "id": "L077",
+      "name": "DREDGE",
+      "url": "https://www.dredge.game/",
+      "domain": "dredge.game",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "黑云沉沉地压在红白条纹灯塔上。",
+      "tags": [
+        "灯塔",
+        "暗调",
+        "海上冒险"
+      ],
+      "poster": "assets/posters/L077-dredge.webp",
+      "posterAlt": "红白条纹灯塔的光束划破海面上空的乌云",
+      "color": "#8c4433",
+      "substyle": "夜色与冒险"
+    },
+    {
+      "id": "L078",
+      "name": "Heaven’s Vault",
+      "url": "https://www.inklestudios.com/heavensvault/",
+      "domain": "inklestudios.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "前景的发光文字与远处遗迹相呼应。",
+      "tags": [
+        "遗迹",
+        "考古",
+        "文字"
+      ],
+      "poster": "assets/posters/L078-heavens-vault.webp",
+      "posterAlt": "发光的符号和破碎石拱门框住远方遗迹",
+      "color": "#97633d",
+      "substyle": "夜色与冒险"
+    },
+    {
+      "id": "L079",
+      "name": "Zoomquilt 2",
+      "url": "https://zoomquilt2.com/",
+      "domain": "zoomquilt2.com",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "怪诞洞穴接着下一幅超现实风景。",
+      "tags": [
+        "洞穴",
+        "无限缩放",
+        "超现实"
+      ],
+      "poster": "assets/posters/L079-zoomquilt-2.webp",
+      "posterAlt": "珊瑚状洞穴通向另一座洞口，红鱼浮在半空",
+      "color": "#935969",
+      "substyle": "夜色与冒险"
+    },
+    {
+      "id": "L080",
+      "name": "Samorost 3",
+      "url": "https://amanita-design.net/games/samorost3.html",
+      "domain": "amanita-design.net",
+      "style": "场景与叙事",
+      "category": "play",
+      "label": "角色与趣味",
+      "description": "苔藓长成山林，一艘小飞船浮在树梢。",
+      "tags": [
+        "微距",
+        "苔藓",
+        "奇幻插画"
+      ],
+      "poster": "assets/posters/L080-samorost-3.webp",
+      "posterAlt": "小飞船漂浮在苔藓、树根和孢子之间",
+      "color": "#717544",
+      "substyle": "夜色与冒险"
+    },
+    {
+      "id": "L081",
+      "name": "Earth Nullschool",
+      "url": "https://earth.nullschool.net/",
+      "domain": "earth.nullschool.net",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "地球表面的风场，像流动的蓝绿丝线。",
+      "tags": [
+        "地球",
+        "风场",
+        "数据可视化"
+      ],
+      "poster": "assets/posters/L081-earth-nullschool.webp",
+      "posterAlt": "密集的蓝绿色风场线绕着地球卷成漩涡",
+      "color": "#16898d",
+      "substyle": "星球与探索"
+    },
+    {
+      "id": "L082",
+      "name": "SpaceEngine",
+      "url": "https://spaceengine.org/",
+      "domain": "spaceengine.org",
+      "style": "场景与叙事",
+      "category": "interact",
+      "label": "交互与实验",
+      "description": "只用一线蓝光，画出暗处的行星。",
+      "tags": [
+        "星云",
+        "宇宙",
+        "行星轮廓"
+      ],
+      "poster": "assets/posters/L082-spaceengine.webp",
+      "posterAlt": "深空中的星球边缘有一道蓝色弧光",
+      "color": "#4a6794",
+      "substyle": "星球与探索"
+    },
+    {
+      "id": "L083",
+      "name": "Outer Wilds",
+      "url": "https://www.mobiusdigitalgames.com/outer-wilds.html",
+      "domain": "mobiusdigitalgames.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "一团篝火照亮弧形星球的一小角。",
+      "tags": [
+        "星际拓荒",
+        "篝火",
+        "星空"
+      ],
+      "poster": "assets/posters/L083-outer-wilds.webp",
+      "posterAlt": "小行星上燃起篝火，火星与星河连成一片",
+      "color": "#b06835",
+      "substyle": "星球与探索"
+    },
+    {
+      "id": "L084",
+      "name": "Haven",
+      "url": "https://www.thegamebakers.com/haven/",
+      "domain": "thegamebakers.com",
+      "style": "场景与叙事",
+      "category": "visual",
+      "label": "排版与视觉",
+      "description": "紫红草坡托着青色天空和一轮巨月。",
+      "tags": [
+        "异星",
+        "草坡",
+        "巨月"
+      ],
+      "poster": "assets/posters/L084-haven.webp",
+      "posterAlt": "一轮巨月升起在紫红色草原和漂浮的岩石上方",
+      "color": "#b14572",
+      "substyle": "星球与探索"
     }
   ],
   "styles": [
@@ -792,5 +1401,17 @@
     "拼贴与混搭",
     "摄影与策展",
     "印刷与档案"
-  ]
+  ],
+  "substyles": {
+    "场景与叙事": [
+      "幻想与秘境",
+      "微缩与漫游",
+      "天空与远眺",
+      "城镇与街巷",
+      "山野与自然",
+      "建筑与栖居",
+      "夜色与冒险",
+      "星球与探索"
+    ]
+  }
 }

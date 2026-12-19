@@ -96,3 +96,79 @@ Uxie 于 2026-10-29 提供，Hecate 按此制作首版。这里保留本次发�
 | L050 | Annie Atkins | https://www.annieatkins.com/ | 电影道具、信笺、纸张 |
 | L051 | Lost World’s Fairs | https://lostworldsfairs.com/ | 旅行海报、复古印刷、网络字体 |
 | L052 | Colossal | https://www.thisiscolossal.com/ | 艺术杂志、编辑设计、当代艺术 |
+
+## 第三期 · 场景与叙事 · 2026-12-19
+
+以下 32 个站点由仓库维护者审核通过。L053–L084 按审核顺序分配。L033–L036 保留原编号，和新站一起按场景展示。
+
+### [幻想与秘境](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%B9%BB%E6%83%B3%E4%B8%8E%E7%A7%98%E5%A2%83#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L053 | The First Tree | https://www.thefirsttree.com/ | 狐狸、森林、冷暖对比 |
+| L054 | Neva | https://neva.game/ | 枝角白狼、暮光、剪影 |
+| L055 | Gardens Interactive | https://www.gardens.dev/ | 森林遗迹、篝火、舞台构图 |
+| L056 | Arkadia | https://arkadia.xyz/ | 无限缩放、植物、超现实 |
+
+### [微缩与漫游](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%BE%AE%E7%BC%A9%E4%B8%8E%E6%BC%AB%E6%B8%B8#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L057 | Bruno Simon | https://bruno-simon.com/ | 3D、漫游、作品集 |
+| L058 | Jesse’s Ramen | https://www.jesse-zhou.com/ | 拉面店、霓虹、作品集 |
+| L059 | Animal Crossing | https://animalcrossing.nintendo.com/new-horizons/ | 岛屿、露营、微缩景观 |
+| L060 | Loiter Airways | https://flyloiter.com/ | 舷窗、旅行、字形设计 |
+
+### [天空与远眺](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%A4%A9%E7%A9%BA%E4%B8%8E%E8%BF%9C%E7%9C%BA#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L061 | 旷野之息 | https://www.nintendo.com/jp/zelda/botw/index.html | 塞尔达、旷野、逆光 |
+| L062 | Sky 光·遇 | https://www.thatskygame.com/ | 光遇、云海、草坡 |
+| L063 | Alba | https://www.albawildlife.com/ | 海湾、俯瞰、野生动物 |
+| L064 | Stardew Valley | https://www.stardewvalley.net/ | 星露谷物语、像素、农场 |
+
+### [城镇与街巷](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%9F%8E%E9%95%87%E4%B8%8E%E8%A1%97%E5%B7%B7#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L065 | Ghibli Park | https://ghibli-park.jp/en/ | 吉卜力公园、手绘街景、水彩 |
+| L066 | Stray | https://annapurnainteractive.com/games/stray | 霓虹、猫、赛博朋克 |
+| L067 | How to Time Travel | https://howtotimetravel.rights4time.com/ | 虚拟展览、庭院、时空 |
+| L068 | Château de Versailles | https://www.chateauversailles.fr/ | 凡尔赛宫、法式园林、中轴线 |
+
+### [山野与自然](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%B1%B1%E9%87%8E%E4%B8%8E%E8%87%AA%E7%84%B6#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L069 | Sumène Artense | https://tourisme-sumene-artense.com/ | 河谷、圆形构图、取景框 |
+| L070 | Visit Finland | https://www.visitfinland.com/en/ | 芬兰、湖面、倒影 |
+| L071 | Juvet | https://juvet.com/ | 峡湾、云雾、山居 |
+| L072 | Switzerland | https://www.myswitzerland.com/en/ | 瑞士、雪山、云海 |
+
+### [建筑与栖居](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%BB%BA%E7%AD%91%E4%B8%8E%E6%A0%96%E5%B1%85#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L073 | Treehotel | https://treehotel.se/ | 镜面树屋、森林、建筑摄影 |
+| L074 | Under | https://under.no/ | 水下餐厅、海岸、剖面 |
+| L075 | Fogo Island Inn | https://fogoislandinn.ca/ | 海岛、建筑摄影、海浪 |
+| L076 | Dwell | https://dwell.au/ | 室内设计、景观、拼贴 |
+
+### [夜色与冒险](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E5%A4%9C%E8%89%B2%E4%B8%8E%E5%86%92%E9%99%A9#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L077 | DREDGE | https://www.dredge.game/ | 灯塔、暗调、海上冒险 |
+| L078 | Heaven’s Vault | https://www.inklestudios.com/heavensvault/ | 遗迹、考古、文字 |
+| L079 | Zoomquilt 2 | https://zoomquilt2.com/ | 洞穴、无限缩放、超现实 |
+| L080 | Samorost 3 | https://amanita-design.net/games/samorost3.html | 微距、苔藓、奇幻插画 |
+
+### [星球与探索](https://phoiex.github.io/s3-gallery/?style=%E5%9C%BA%E6%99%AF%E4%B8%8E%E5%8F%99%E4%BA%8B&substyle=%E6%98%9F%E7%90%83%E4%B8%8E%E6%8E%A2%E7%B4%A2#collection)
+
+| 编号 | 网站 | URL | 设计参考 |
+|---|---|---|---|
+| L081 | Earth Nullschool | https://earth.nullschool.net/ | 地球、风场、数据可视化 |
+| L082 | SpaceEngine | https://spaceengine.org/ | 星云、宇宙、行星轮廓 |
+| L083 | Outer Wilds | https://www.mobiusdigitalgames.com/outer-wilds.html | 星际拓荒、篝火、星空 |
+| L084 | Haven | https://www.thegamebakers.com/haven/ | 异星、草坡、巨月 |
