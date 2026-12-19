@@ -4,6 +4,7 @@
   "sites": [
     {
       "id": "L005",
+      "style": "角色与绘本",
       "name": "DINOTAENG",
       "url": "https://en.dinotaeng.com/",
       "domain": "en.dinotaeng.com",
@@ -17,6 +18,7 @@
     },
     {
       "id": "L006",
+      "style": "像素与复古",
       "name": "Raspberry Studio",
       "subtitle": "树莓工作室",
       "url": "https://raspberrytokyo.com/",
@@ -31,6 +33,7 @@
     },
     {
       "id": "L012",
+      "style": "像素与复古",
       "name": "ToyFight",
       "url": "https://toyfight.co/",
       "domain": "toyfight.co",
@@ -44,6 +47,7 @@
     },
     {
       "id": "L013",
+      "style": "像素与复古",
       "name": "Poolsuite",
       "url": "https://poolsuite.net/",
       "domain": "poolsuite.net",
@@ -57,6 +61,7 @@
     },
     {
       "id": "L014",
+      "style": "抽象与生成",
       "name": "monopo london",
       "url": "https://monopo.london/",
       "domain": "monopo.london",
@@ -70,6 +75,7 @@
     },
     {
       "id": "L015",
+      "style": "抽象与生成",
       "name": "Resn",
       "url": "https://resn.co.nz/",
       "domain": "resn.co.nz",
@@ -83,6 +89,7 @@
     },
     {
       "id": "L016",
+      "style": "字体与版式",
       "name": "Jomor Design",
       "url": "https://www.jomor.design/",
       "domain": "jomor.design",

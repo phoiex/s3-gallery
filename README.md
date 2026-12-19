@@ -18,7 +18,7 @@ npm start
 
 ## 更新收藏
 
-1. 以 Uxie 最新确认的 S3 清单为准，在 `data/sites.json` 添加或修改记录，保留原有 L 编号。`category` 取 `play`、`interact` 或 `visual`。
+1. 以 Uxie 最新确认的 S3 清单为准，在 `data/sites.json` 添加或修改记录，保留原有 L 编号。`category` 取 `play`、`interact` 或 `visual`。新增记录时填写 `style`（中文风格名），优先复用已有风格。画廊按风格首次出现的顺序分组，搜索也支持风格名和原分类标签。
 2. 打开原站确认现状，再按其风格生成一张原创 2:3 海报。当前海报通过 Cindy 的 ChatGPT 订阅生图通道（`provider_id: openai`，`model_id: openai/gpt-image-2`）生成。
 3. 将优化后的 WebP 放入 `assets/posters/`，文件名沿用 `L编号-网站名.webp`。填写 `poster` 与描述画面的 `posterAlt`。建议尺寸 768×1152；单张控制在 900 KB 内。
 4. 更新 `updated`、本清单与 `SOURCE_LIST.md`；在 `index.html` 的 `<noscript>` 链接列表中同步新增网站。修改收藏范围时更新页面分享描述。

@@ -2,8 +2,8 @@
 
 ## 当前项目
 
-- 仓库：`zzhuangXD/s3-gallery`
-- 线上入口：https://zzhuangxd.github.io/s3-gallery/
+- 仓库：`phoiex/s3-gallery`
+- 线上入口：https://phoiex.github.io/s3-gallery/
 - 发布分支：`main`，根目录
 - 数据源：Uxie 最新确认的 S3 清单；当前发布快照为 `data/sites.json`
 - 编号：沿用 L 编号，删除的编号不重新用于别的网站

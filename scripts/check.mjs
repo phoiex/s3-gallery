@@ -17,7 +17,7 @@ for (const site of collection.sites) {
   assert.ok(!urls.has(url.href), `Duplicate URL ${url.href}`);
   urls.add(url.href);
   assert.ok(['play', 'interact', 'visual'].includes(site.category));
-  for (const key of ['name', 'label', 'description', 'posterAlt', 'domain']) assert.ok(site[key]?.length, `Missing ${key}: ${site.id}`);
+  for (const key of ['name', 'style', 'label', 'description', 'posterAlt', 'domain']) assert.ok(site[key]?.length, `Missing ${key}: ${site.id}`);
   assert.ok(site.tags.length > 0 && site.tags.every(tag => typeof tag === 'string'));
   assert.match(site.poster, /^assets\/posters\/[A-Za-z0-9-]+\.webp$/);
   const image = await readFile(new URL(site.poster, root));
